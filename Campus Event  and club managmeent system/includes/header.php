@@ -22,3 +22,4 @@
         <a href="register.php">Register</a>
     </nav>
 </header>
+</body>
